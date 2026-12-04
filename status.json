@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-04T17:53:54+00:00",
+ "updated": "2026-12-04T18:09:44+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "47391880484"
+  "run": "47394557124"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-04T12:53-05:00"
+  "now_local": "2026-12-04T13:09-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -293,20 +293,20 @@
  },
  "learned": {
   "trends": {
-   "date": "2026-12-03",
-   "summary": "Gaming Reels in December 2026 are heavily leaning into original high-retention editing styles that blend cinematic audio with rapid pacing. Instagram's latest algorithmic focus prioritizes view duration and saves, making instant payoff hooks and clean audio syncs critical for the GTA 6, Call of Duty, and FC 27 niches.",
+   "date": "2026-12-04",
+   "summary": "Instagram Reels algorithms heavily reward original gameplay with rapid retention hooks and native interactive stickers. Gaming content is performing best when blending high-velocity action with relatable community meme culture.",
    "reel_types": [
+    "meme_bar",
     "replay",
     "classic",
-    "pov",
-    "montage"
+    "pov"
    ],
    "new_ideas": [
-    "Interactive vote-prompt overlays letting viewers predict the next in-game play before the cut.",
-    "Side-by-side real-world physics comparison versus in-game engine physics."
+    "Split-screen dual gameplay comparison showing expectation vs. gaming reality",
+    "ASMR keyboard/controller audio blended seamlessly with high-gain in-game sound effects"
    ],
    "algorithm": [
-    "Instagram's recent algorithm updates place a higher weight on 'Sends per Reach' and watch time completion, rewarding creators who cut out all dead air."
+    "Instagram continues to prioritize original content and penalize unoriginal aggregators; ensure all gameplay clips feature unique editing, cuts, or commentary."
    ]
   },
   "instagram": {
@@ -470,8 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-03 20:29:25] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
-  "[2026-12-03 20:44:26] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-03 20:59:30] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-03 21:14:34] ! replies: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-03 21:14:34] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
@@ -589,6 +587,8 @@
   "[2026-12-04 17:23:48] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-04 17:38:53] ! replies: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-04 17:38:53] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
-  "[2026-12-04 17:53:53] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412"
+  "[2026-12-04 17:53:53] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
+  "[2026-12-04 18:09:42] 📈 trend brief updated (gemini): Instagram Reels algorithms heavily reward original gameplay with rapid retention hooks and native interactive stickers. ",
+  "[2026-12-04 18:09:43] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412"
  ]
 }

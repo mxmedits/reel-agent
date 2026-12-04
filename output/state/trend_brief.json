@@ -1,147 +1,136 @@
 {
-  "summary": "Gaming Reels in December 2026 are heavily leaning into original high-retention editing styles that blend cinematic audio with rapid pacing. Instagram's latest algorithmic focus prioritizes view duration and saves, making instant payoff hooks and clean audio syncs critical for the GTA 6, Call of Duty, and FC 27 niches.",
+  "summary": "Instagram Reels algorithms heavily reward original gameplay with rapid retention hooks and native interactive stickers. Gaming content is performing best when blending high-velocity action with relatable community meme culture.",
   "formats": [
     {
-      "name": "Instant Action Hook",
-      "how": "Start the Reel right at the peak moment or crash for 1.5 seconds, then cut back to the setup to hook the viewer instantly."
+      "name": "Payoff-First Teaser",
+      "how": "Show the absolute best 2-second clutch or crash immediately in the first 0.5 seconds before resetting to the build-up."
     },
     {
-      "name": "Dynamic Audio Drop",
-      "how": "Sync the loudest bass drop or instrumental shift in the phonk track with a massive in-game explosion, tackle, or headshot."
+      "name": "Meme Context Bar",
+      "how": "Place a clean white background box with bold black text at the top of the video framing the gaming clip in a relatable daily life scenario."
     }
   ],
   "edit_styles": {
     "recommended": "replay",
-    "notes": "replay works best for sports and tactical shooters; classic is best for high-speed GTA 6 moments; pov fits relatable gaming frustrations."
+    "notes": "Classic works best for fast Call of Duty multi-kills; replay works best for GTA 6 physics stunts; meme_bar works best for EA FC 27 rage moments."
   },
   "reel_types": {
     "recommended": [
+      "meme_bar",
       "replay",
       "classic",
-      "pov",
-      "montage"
+      "pov"
     ],
     "new_ideas": [
-      "Interactive vote-prompt overlays letting viewers predict the next in-game play before the cut.",
-      "Side-by-side real-world physics comparison versus in-game engine physics."
+      "Split-screen dual gameplay comparison showing expectation vs. gaming reality",
+      "ASMR keyboard/controller audio blended seamlessly with high-gain in-game sound effects"
     ]
   },
   "music": {
     "genres": [
-      "Aggressive Phonk",
-      "Cinematic Orchestral",
-      "Hype Trap"
+      "phonk",
+      "hype",
+      "electronic"
     ],
     "search_terms": [
       "drift phonk",
-      "gaming phonk",
-      "epic orchestral",
-      "bass boosted hype"
+      "gaming edit",
+      "bass boost",
+      "hard phonk"
     ],
     "mood_bias": "hype",
     "songs": [
       {
-        "title": "Kordhell - Murder in My Mind",
-        "artist": "Kordhell",
+        "title": "METAMORPHOSIS",
+        "artist": "INTERWORLD",
+        "hype": "hype",
+        "why": "Dominating high-speed montage edits and clutch gaming highlights."
+      },
+      {
+        "title": "RAVE",
+        "artist": "Dxrk ダーク",
         "mood": "hype",
-        "why": "Dominating high-octane driving and action clips this month."
-      },
-      {
-        "title": "DVRST - Close Eyes",
-        "artist": "DVRST",
-        "mood": "intense",
-        "why": "Massive use in smooth drift and clutch compilation edits."
-      },
-      {
-        "title": "Interstellar Main Theme (Slowed)",
-        "artist": "Hans Zimmer",
-        "mood": "epic",
-        "why": "Used for massive cinematic exploration and fail moments."
-      },
-      {
-        "title": "SXMPRA - COWBELL WARRIOR!",
-        "artist": "SXMPRA",
-        "mood": "hype",
-        "why": "Go-to track for aggressive tactical shooter clips."
+        "why": "Massive engagement driver for fast-paced action and clean gameplay sequences."
       }
-    ],
-    "games": {
-      "gta6": {
-        "angles": [
-          "Insane physics stunts",
-          "Police AI chaos",
-          "Next-gen lighting showcases"
-        ],
-        "timely": [
-          "December holiday season open-world exploration",
-          "New community stunt spots"
-        ],
-        "hashtags": [
-          "#gta6",
-          "#gtavi",
-          "#gta6clips",
-          "#gamingcommunity"
-        ],
-        "avoid": [
-          "Unverified leaks",
-          "Low-resolution recordings"
-        ]
-      },
-      "cod": {
-        "angles": [
-          "Insane sniper flicks",
-          "Proximity chat reactions",
-          "Clutch 1v4 wins"
-        ],
-        "timely": [
-          "Current seasonal weapon metas",
-          "Ranked play grind highlights"
-        ],
-        "hashtags": [
-          "#cod",
-          "#callofduty",
-          "#mw3",
-          "#codclips"
-        ],
-        "avoid": [
-          "Cheater accusations",
-          "Muted lobby audio clips"
-        ]
-      },
-      "fc27": {
-        "angles": [
-          "Panna and skill run highlights",
-          "Last-minute winning goals",
-          "Outrageous goalkeeper glitches"
-        ],
-        "timely": [
-          "Ultimate Team weekend league madness",
-          "Team of the Week bangers"
-        ],
-        "hashtags": [
-          "#fc27",
-          "#easportsfc",
-          "#fifa",
-          "#fut"
-        ],
-        "avoid": [
-          "Generic menu scrolling",
-          "Unremarkable tap-in goals"
-        ]
-      }
+    ]
+  },
+  "games": {
+    "gta6": {
+      "angles": [
+        "physics fails",
+        "police chases",
+        "traffic chaos"
+      ],
+      "timely": [
+        "December 2026 open-world exploration clips",
+        "next-gen visual details"
+      ],
+      "hashtags": [
+        "#gta6",
+        "#gtavicecity",
+        "#gtaedit",
+        "#gamingclips"
+      ],
+      "avoid": [
+        "outdated leaks",
+        "modded clickbait"
+      ]
+    },
+    "cod": {
+      "angles": [
+        "hot mic reactions",
+        "sniping clutches",
+        "movement guides"
+      ],
+      "timely": [
+        "Season updates",
+        "ranked play highlights"
+      ],
+      "hashtags": [
+        "#callofduty",
+        "#codmw3",
+        "#codclips",
+        "#warzone"
+      ],
+      "avoid": [
+        "low-res captures",
+        "uncut matches"
+      ]
+    },
+    "fc27": {
+      "angles": [
+        "last minute winners",
+        "controller break moments",
+        "glitchy celebrations"
+      ],
+      "timely": [
+        "Ultimate Team weekend league stress",
+        "TOTY hype"
+      ],
+      "hashtags": [
+        "#fc27",
+        "#easportsfc",
+        "#fut",
+        "#fifarage"
+      ],
+      "avoid": [
+        "static menu screens",
+        "boring standard goals"
+      ]
     }
   },
   "caption_tips": [
-    "Keep captions under 6 words to maintain viewer attention on the gameplay video.",
-    "Use open-ended questions in the comments to drive algorithm-boosting reply chains."
+    "Keep captions under 5 words to force users to read comments while the reel loops.",
+    "Use a single relevant emoji that matches the vibe of the clip.",
+    "Avoid generic hashtags in the caption; put them cleanly in the first comment."
   ],
   "algorithm_updates": [
-    "Instagram's recent algorithm updates place a higher weight on 'Sends per Reach' and watch time completion, rewarding creators who cut out all dead air."
+    "Instagram continues to prioritize original content and penalize unoriginal aggregators; ensure all gameplay clips feature unique editing, cuts, or commentary."
   ],
   "sources": [
-    "https://about.instagram.com/blog/announcements",
-    "https://creators.instagram.com/"
+    "https://about.instagram.com/blog",
+    "https://creator.instagram.com/"
   ],
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "provider": "gemini"
 }

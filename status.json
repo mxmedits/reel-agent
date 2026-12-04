@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-04T14:38:40+00:00",
+ "updated": "2026-12-04T14:53:35+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "47356040328"
+  "run": "47358728150"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-04T09:38-05:00"
+  "now_local": "2026-12-04T09:53-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -470,8 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-03 17:14:02] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
-  "[2026-12-03 17:29:18] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-03 17:44:07] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-03 18:00:00] 📈 trend brief updated (gemini): Gaming Reels in December 2026 are heavily leaning into original high-retention editing styles that blend cinematic audio",
   "[2026-12-03 18:00:00] ! replies: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
@@ -589,6 +587,8 @@
   "[2026-12-04 14:23:22] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-04 14:38:25] installing ffmpeg on GitHub's computer (about half a minute)",
   "[2026-12-04 14:38:39]   (Instagram hashtag search not available for this app yet: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412)",
-  "[2026-12-04 14:38:39] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412"
+  "[2026-12-04 14:38:39] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
+  "[2026-12-04 14:53:34] ! replies: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
+  "[2026-12-04 14:53:34] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412"
  ]
 }

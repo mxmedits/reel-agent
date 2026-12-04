@@ -1705,3 +1705,5 @@
 [2026-12-04 14:53:34] ! replies: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412
 [2026-12-04 14:53:34] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412
 [2026-12-04 15:08:35] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412
+[2026-12-04 15:23:43] 📊 Only 0 reel(s) with stats so far. The audit needs at least 3; it will run again later.
+[2026-12-04 15:23:43] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412

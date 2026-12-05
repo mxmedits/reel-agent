@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-05T05:37:59+00:00",
+ "updated": "2026-12-05T05:53:06+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "47484801995"
+  "run": "47486047781"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-05T00:37-05:00"
+  "now_local": "2026-12-05T00:53-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -470,7 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-04 09:01:12] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-04 09:16:08] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-04 09:31:14] ! replies: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
   "[2026-12-04 09:31:14] ! profile check: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412",
@@ -589,6 +588,7 @@
   "[2026-12-05 05:07:51] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-05 05:22:57] ! replies: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-05 05:22:57] ! profile check: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-05 05:37:58] ! profile check: Instagram API error (200/5258005): API access blocked."
+  "[2026-12-05 05:37:58] ! profile check: Instagram API error (200/5258005): API access blocked.",
+  "[2026-12-05 05:53:05] ! profile check: Instagram API error (200/5258005): API access blocked."
  ]
 }

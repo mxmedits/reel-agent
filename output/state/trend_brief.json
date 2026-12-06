@@ -1,0 +1,129 @@
+{
+  "summary": "Instagram Reels algorithms heavily reward original gameplay with strong retention hooks in the first 2 seconds. Looping edits and timely live-service events for GTA 6, Call of Duty, and EA Sports FC 27 continue to dominate gaming niche explore feeds.",
+  "formats": [
+    {
+      "name": "Payoff-First Teaser",
+      "how": "Show the craziest 1.5 seconds of the clip right at the beginning before cutting to the full setup."
+    },
+    {
+      "name": "Dynamic Subtitle Callouts",
+      "how": "Use fast, kinetic text highlights synced to in-game callouts or player reactions to hold attention past the 3-second mark."
+    }
+  ],
+  "edit_styles": {
+    "recommended": "replay",
+    "notes": "Classic works best for fast multiplayer frags in Call of Duty; replay is essential for clean EA Sports FC 27 volleys and GTA 6 stunt physics."
+  },
+  "reel_types": {
+    "recommended": [
+      "replay",
+      "classic",
+      "slowmo",
+      "montage"
+    ],
+    "new_ideas": [
+      "Split-screen comparison Reels showing real-world physics vs GTA 6 gameplay footage.",
+      "Side-by-side audio reactive edits matching Call of Duty reload sounds to trending phonk beats."
+    ]
+  },
+  "music": {
+    "genres": [
+      "phonk",
+      "gaming electronic",
+      "hype hip-hop"
+    ],
+    "search_terms": [
+      "phonk",
+      "gaming edit",
+      "slowed reverb",
+      "bass boost"
+    ],
+    "mood_bias": "hype",
+    "songs": [
+      {
+        "title": "METAMORPHOSIS",
+        "artist": "INTERWORLD",
+        "mood": "hype",
+        "why": "Dominates high-energy montage edits and clutch gameplay moments."
+      },
+      {
+        "title": "Aruarian Dance",
+        "artist": "Nujabes",
+        "mood": "chill",
+        "why": "Popular background track for cinematic cruising and open-world exploration clips."
+      }
+    ]
+  },
+  "games": {
+    "gta6": {
+      "angles": [
+        "physics engine glitches",
+        "cop chases",
+        "cinematic exploration"
+      ],
+      "timely": [
+        "recent trailer drops and official gameplay breakdown discussions"
+      ],
+      "hashtags": [
+        "#gta6",
+        "#gtaiv",
+        "#gtaclips",
+        "#gaming"
+      ],
+      "avoid": [
+        "leaked pre-release builds or story spoilers"
+      ]
+    },
+    "cod": {
+      "angles": [
+        "search and destroy clutches",
+        "sniping montages",
+        "proximity chat reactions"
+      ],
+      "timely": [
+        "current seasonal weapon meta updates"
+      ],
+      "hashtags": [
+        "#cod",
+        "#callofduty",
+        "#warzone",
+        "#codclips"
+      ],
+      "avoid": [
+        "exploits or unauthorized cheating software footage"
+      ]
+    },
+    "fc27": {
+      "angles": [
+        "last minute outside-the-box bangers",
+        "skill run highlights",
+        "keeper rage quits"
+      ],
+      "timely": [
+        "Ultimate Team weekend league highlights"
+      ],
+      "hashtags": [
+        "#fc27",
+        "#easportsfc",
+        "#fifa",
+        "#fut"
+      ],
+      "avoid": [
+        "pay-to-win controversy rants"
+      ]
+    }
+  },
+  "caption_tips": [
+    "Keep captions under 8 words to encourage looping while viewers read.",
+    "End with a low-friction question to drive comments (e.g., 'What would you do here?')."
+  ],
+  "algorithm_updates": [
+    "Instagram's recent updates emphasize original content creation and penalize uncredited reposts; ensure all gameplay is 100% captured firsthand."
+  ],
+  "sources": [
+    "https://about.instagram.com/blog",
+    "https://creators.instagram.com/"
+  ],
+  "date": "2026-12-05",
+  "provider": "gemini"
+}

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T14:38:39+00:00",
+  "updated": "2026-12-06T14:45:16+00:00",
   "games": {},
   "notes": [
-    "hashtag search unavailable: Instagram API error (200/None): Cannot call API for app 1796388812123291 on behalf of user 2907155926307412"
+    "hashtag search unavailable: Instagram API error (200/5258005): API access blocked."
   ],
   "overall_caption_stats": {}
 }

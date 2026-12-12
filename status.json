@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-12T15:42:35+00:00",
+ "updated": "2026-12-12T15:57:24+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "48993016125"
+  "run": "48994510229"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-12T10:42-05:00"
+  "now_local": "2026-12-12T10:57-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -470,7 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-11 18:34:27] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:50:16] 📈 trend brief updated (gemini): Instagram Reels algorithms heavily favor high initial retention and original gameplay loops, pushing creators to drop vi",
   "[2026-12-11 18:50:16] ! replies: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:50:16] ! profile check: Instagram API error (200/5258005): API access blocked.",
@@ -589,6 +588,7 @@
   "[2026-12-12 15:12:57] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-12 15:27:28] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-12 15:42:35] ! replies: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-12 15:42:35] ! profile check: Instagram API error (200/5258005): API access blocked."
+  "[2026-12-12 15:42:35] ! profile check: Instagram API error (200/5258005): API access blocked.",
+  "[2026-12-12 15:57:23] ! profile check: Instagram API error (200/5258005): API access blocked."
  ]
 }

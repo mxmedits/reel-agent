@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-12T15:12:58+00:00",
+ "updated": "2026-12-12T15:27:28+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "48989945549"
+  "run": "48991484358"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-12T10:12-05:00"
+  "now_local": "2026-12-12T10:27-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -470,7 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-11 18:04:25] ! replies: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:04:26] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:19:29] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:34:27] ! profile check: Instagram API error (200/5258005): API access blocked.",
@@ -589,6 +588,7 @@
   "[2026-12-12 14:57:21] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-12 15:12:29] installing ffmpeg on GitHub's computer (about half a minute)",
   "[2026-12-12 15:12:57]   (Instagram hashtag search not available for this app yet: Instagram API error (200/5258005): API access blocked.)",
-  "[2026-12-12 15:12:57] ! profile check: Instagram API error (200/5258005): API access blocked."
+  "[2026-12-12 15:12:57] ! profile check: Instagram API error (200/5258005): API access blocked.",
+  "[2026-12-12 15:27:28] ! profile check: Instagram API error (200/5258005): API access blocked."
  ]
 }

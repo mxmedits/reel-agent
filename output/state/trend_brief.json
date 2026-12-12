@@ -1,0 +1,133 @@
+{
+  "summary": "Instagram Reels algorithms heavily favor high initial retention and original gameplay loops, pushing creators to drop viewers directly into the action without long intros. Audio tracks with heavy bass drops combined with fast cuts continue to dominate the gaming community's watch time.",
+  "formats": [
+    {
+      "name": "Hook-First Payoff",
+      "how": "Start the Reel 0.5 seconds before the most chaotic or clutch moment, then rewind or slow down for context."
+    },
+    {
+      "name": "Split-Screen Context",
+      "how": "Pair an intense gameplay clip on top with a relatable gamer reaction or text thread on the bottom."
+    }
+  ],
+  "edit_styles": {
+    "recommended": "replay",
+    "notes": "Classic works best for instant action; replay is essential for complex clutch plays; meme_bar works for relatable casual failures."
+  },
+  "reel_types": {
+    "recommended": [
+      "replay",
+      "classic",
+      "slowmo",
+      "pov"
+    ],
+    "new_ideas": [
+      "Cinematic first-person perspective tours using in-game photo modes with smooth drone camera pans.",
+      "Side-by-side graphical comparisons showing physics engines during chaotic multiplayer crashes."
+    ]
+  },
+  "music": {
+    "genres": [
+      "Phonk",
+      "Hype Electronic",
+      "Cinematic Trap"
+    ],
+    "search_terms": [
+      "gaming phonk",
+      "aggressive phonk",
+      "hype beat",
+      "bass boost edit"
+    ],
+    "mood_bias": "hype",
+    "songs": [
+      {
+        "title": "METAMORPHOSIS",
+        "artist": "INTERWORLD",
+        "mood": "hype",
+        "why": "Dominates high-speed montage edits and clutch gaming highlights."
+      },
+      {
+        "title": "Aruarian Dance",
+        "artist": "Nujabes",
+        "mood": "chill",
+        "why": "Popular background audio for atmospheric open-world exploration clips."
+      }
+    ]
+  },
+  "games": {
+    "gta6": {
+      "angles": [
+        "Police AI chaos",
+        "Traffic physics fails",
+        "Next-gen visual detail showcases"
+      ],
+      "timely": [
+        "Community analysis of newly surfaced leaked trailer details",
+        "Vice City map speculation breakdowns"
+      ],
+      "hashtags": [
+        "#gta6",
+        "#gtaiv",
+        "#gtaclips",
+        "#gamingcommunity"
+      ],
+      "avoid": [
+        "Posting unverified leaked source code or low-res mobile footage"
+      ]
+    },
+    "cod": {
+      "angles": [
+        "Insane sniper flicks",
+        "Proximity chat reactions",
+        "Last-second Warzone wins"
+      ],
+      "timely": [
+        "Season update weapon meta shifts",
+        "New map integration highlights"
+      ],
+      "hashtags": [
+        "#cod",
+        "#warzone",
+        "#callofduty",
+        "#codclips"
+      ],
+      "avoid": [
+        "Using patched glitch spots or promoting exploit tools"
+      ]
+    },
+    "fc27": {
+      "angles": [
+        "Last-minute 90th-minute winners",
+        "Outrageous goalkeeper glitches",
+        "Panna and skill-move humiliating goals"
+      ],
+      "timely": [
+        "Ultimate Team Weekend League rage moments",
+        "Team of the Week player pack reactions"
+      ],
+      "hashtags": [
+        "#fc27",
+        "#easportsfc",
+        "#fut",
+        "#fifa"
+      ],
+      "avoid": [
+        "Excessive pack opening simulations without actual gameplay payoffs"
+      ]
+    }
+  },
+  "caption_tips": [
+    "Keep captions under 6 words to maintain focus on the video loop.",
+    "Use open-ended questions in captions to drive comment section debates.",
+    "Avoid generic hashtags; stick to 4-5 hyper-specific game tags."
+  ],
+  "algorithm_updates": [
+    "Instagram's recent creator updates prioritize original content markers and penalize unedited reposts from other platforms without native formatting."
+  ],
+  "sources": [
+    "https://about.instagram.com/blog",
+    "https://creators.instagram.com/"
+  ],
+  "date": "2026-12-11",
+  "provider": "gemini"
+}

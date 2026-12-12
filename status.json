@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-12T14:57:22+00:00",
+ "updated": "2026-12-12T15:12:58+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "48988418740"
+  "run": "48989945549"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-12T09:57-05:00"
+  "now_local": "2026-12-12T10:12-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -310,7 +310,7 @@
    ]
   },
   "instagram": {
-   "updated": "2026-12-10T14:59:55+00:00",
+   "updated": "2026-12-12T15:12:57+00:00",
    "notes": [
     "hashtag search unavailable: Instagram API error (200/5258005): API access blocked."
    ],
@@ -470,9 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-11 17:19:21] ! profile check: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-11 17:34:23] ! profile check: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-11 17:49:32] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:04:25] ! replies: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:04:26] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-11 18:19:29] ! profile check: Instagram API error (200/5258005): API access blocked.",
@@ -589,6 +586,9 @@
   "[2026-12-12 14:34:50] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-12 14:42:16] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-12 14:57:21] ! replies: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-12 14:57:21] ! profile check: Instagram API error (200/5258005): API access blocked."
+  "[2026-12-12 14:57:21] ! profile check: Instagram API error (200/5258005): API access blocked.",
+  "[2026-12-12 15:12:29] installing ffmpeg on GitHub's computer (about half a minute)",
+  "[2026-12-12 15:12:57]   (Instagram hashtag search not available for this app yet: Instagram API error (200/5258005): API access blocked.)",
+  "[2026-12-12 15:12:57] ! profile check: Instagram API error (200/5258005): API access blocked."
  ]
 }

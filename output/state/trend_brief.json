@@ -1,0 +1,132 @@
+{
+  "summary": "Instagram Reels algorithms heavily favor native-feeling gaming clips that avoid hard cuts in the first 2 seconds to retain average watch time. Creators are leaning into localized community discussions in comments, driving algorithmic reach through high comment-to-share ratios.",
+  "formats": [
+    {
+      "name": "Hook-Driven Playoff",
+      "how": "Start with an unbelievable moment or close-call explosion right at 0:01, then instantly reverse to context before the grand payoff."
+    }
+  ],
+  "edit_styles": {
+    "recommended": "classic",
+    "notes": "Classic works best for immediate retention; slowmo shines on close-quarters combat; replay excels for high-skill shots."
+  },
+  "reel_types": {
+    "recommended": [
+      "classic",
+      "slowmo",
+      "pov",
+      "montage"
+    ],
+    "new_ideas": [
+      "Side-by-side split screen comparing old-gen physics vs current-gen engine anomalies",
+      "Silent gameplay synced entirely to ambient ASMR sound design without background music"
+    ]
+  },
+  "music": {
+    "genres": [
+      "phonk",
+      "hype",
+      "cinematic electronic"
+    ],
+    "search_terms": [
+      "drift phonk",
+      "gaming phonk",
+      "epic bass boost",
+      "synthwave hype"
+    ],
+    "mood_bias": "hype",
+    "songs": [
+      {
+        "title": "METAMORPHOSIS",
+        "artist": "INTERWORLD",
+        "mood": "hype",
+        "why": "Dominates high-energy montages and clutch gameplay moments across gaming reels."
+      },
+      {
+        "title": "Murder In My Mind",
+        "artist": "Kordhell",
+        "mood": "intense",
+        "why": "Top choice for fast-paced shooter highlights and chaotic vehicular stunts."
+      }
+    ]
+  },
+  "games": {
+    "gta6": {
+      "angles": [
+        "traffic AI freakouts",
+        "police chase escapes",
+        "sunset cruising aesthetics"
+      ],
+      "timely": [
+        "Winter weather update hype",
+        "community mapping theories"
+      ],
+      "hashtags": [
+        "#gta6",
+        "#gtavi",
+        "#gtaedit",
+        "#gamingclips"
+      ],
+      "avoid": [
+        "clickbait leaks",
+        "unverified release dates"
+      ]
+    },
+    "cod": {
+      "angles": [
+        "insane sniper flicks",
+        "hot mic reactions",
+        "last-second search and destroy clutches"
+      ],
+      "timely": [
+        "Season reloaded updates",
+        "new weapon meta balancing"
+      ],
+      "hashtags": [
+        "#codclips",
+        "#mw3",
+        "#warzone",
+        "#callofduty"
+      ],
+      "avoid": [
+        "cheating accusations",
+        "toxic lobby rants"
+      ]
+    },
+    "fc27": {
+      "angles": [
+        "ridiculous outside-the-box trivellas",
+        "goalkeeper blunder comedy",
+        "fut champs rage quits"
+      ],
+      "timely": [
+        "Team of the week drops",
+        "winter wildcards promotion"
+      ],
+      "hashtags": [
+        "#fc27",
+        "#easportsfc",
+        "#fut",
+        "#fifagenerations"
+      ],
+      "avoid": [
+        "scripting conspiracy rants",
+        "unlicensed player names"
+      ]
+    }
+  },
+  "caption_tips": [
+    "Keep text overlays under 5 words to prevent cluttering mobile screens.",
+    "Ask an engaging question in the caption to spike comment velocity.",
+    "Place primary keywords in the first sentence for better search indexing."
+  ],
+  "algorithm_updates": [
+    "Instagram continues to prioritize original content and penalizes unedited third-party watermarks; ensure gameplay is clean and natively cropped to 9:16."
+  ],
+  "sources": [
+    "https://about.instagram.com/blog",
+    "https://creators.instagram.com/"
+  ],
+  "date": "2026-12-18",
+  "provider": "gemini"
+}

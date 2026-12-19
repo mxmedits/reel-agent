@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-19T19:26:55+00:00",
+ "updated": "2026-12-19T19:42:41+00:00",
  "note": "",
  "agent": {
   "paused": false,
@@ -12,7 +12,7 @@
   "handle": "@average_gamingclipz",
   "timezone": "America/Toronto",
   "version": "a405df1",
-  "run": "50529699497"
+  "run": "50531210137"
  },
  "schedule": {
   "times": [
@@ -27,7 +27,7 @@
    "10:00",
    "23:30"
   ],
-  "now_local": "2026-12-19T14:26-05:00"
+  "now_local": "2026-12-19T14:42-05:00"
  },
  "settings": {
   "handle": "@average_gamingclipz",
@@ -293,20 +293,20 @@
  },
  "learned": {
   "trends": {
-   "date": "2026-12-18",
-   "summary": "Instagram Reels algorithms heavily favor native-feeling gaming clips that avoid hard cuts in the first 2 seconds to retain average watch time. Creators are leaning into localized community discussions in comments, driving algorithmic reach through high comment-to-share ratios.",
+   "date": "2026-12-19",
+   "summary": "Instagram's algorithm heavily favors high-retention gaming edits that use rapid text hooks and loop cleanly within the first 3 seconds. Creators are seeing strong reach by aligning fast-paced gameplay clips with aggressive phonk or cinematic build-ups.",
    "reel_types": [
+    "replay",
     "classic",
     "slowmo",
-    "pov",
     "montage"
    ],
    "new_ideas": [
-    "Side-by-side split screen comparing old-gen physics vs current-gen engine anomalies",
-    "Silent gameplay synced entirely to ambient ASMR sound design without background music"
+    "Split-screen comparison Reels showing player input vs. in-game chaotic results",
+    "Interactive mini-quiz overlays prompting the viewer to guess the exact play outcome"
    ],
    "algorithm": [
-    "Instagram continues to prioritize original content and penalizes unedited third-party watermarks; ensure gameplay is clean and natively cropped to 9:16."
+    "Instagram continues to prioritize original content and share rate over basic view counts, pushing creators to make clips people want to send to friends."
    ]
   },
   "instagram": {
@@ -470,8 +470,6 @@
   "read_at": "2026-11-23T05:06:40+00:00"
  },
  "log": [
-  "[2026-12-18 22:38:15] ! profile check: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-18 22:53:08] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-18 23:08:06] ! replies: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-18 23:08:06] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-18 23:19:22] ! profile check: Instagram API error (200/5258005): API access blocked.",
@@ -589,6 +587,8 @@
   "[2026-12-19 18:56:51] ! profile check: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-19 19:11:55] ! replies: Instagram API error (200/5258005): API access blocked.",
   "[2026-12-19 19:11:55] ! profile check: Instagram API error (200/5258005): API access blocked.",
-  "[2026-12-19 19:26:54] ! profile check: Instagram API error (200/5258005): API access blocked."
+  "[2026-12-19 19:26:54] ! profile check: Instagram API error (200/5258005): API access blocked.",
+  "[2026-12-19 19:42:40] 📈 trend brief updated (gemini): Instagram's algorithm heavily favors high-retention gaming edits that use rapid text hooks and loop cleanly within the f",
+  "[2026-12-19 19:42:41] ! profile check: Instagram API error (200/5258005): API access blocked."
  ]
 }

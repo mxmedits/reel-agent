@@ -1,132 +1,130 @@
 {
-  "summary": "Instagram Reels algorithms heavily favor native-feeling gaming clips that avoid hard cuts in the first 2 seconds to retain average watch time. Creators are leaning into localized community discussions in comments, driving algorithmic reach through high comment-to-share ratios.",
+  "summary": "Instagram's algorithm heavily favors high-retention gaming edits that use rapid text hooks and loop cleanly within the first 3 seconds. Creators are seeing strong reach by aligning fast-paced gameplay clips with aggressive phonk or cinematic build-ups.",
   "formats": [
     {
-      "name": "Hook-Driven Playoff",
-      "how": "Start with an unbelievable moment or close-call explosion right at 0:01, then instantly reverse to context before the grand payoff."
+      "name": "Hook-First Teaser",
+      "how": "Show the absolute best 2-second payoff or explosion at the very 0:00 mark before cutting to the setup."
+    },
+    {
+      "name": "Text-Led POV",
+      "how": "Place a bold, highly relatable 'POV:' text box at the top center to anchor the viewer's attention instantly."
     }
   ],
   "edit_styles": {
-    "recommended": "classic",
-    "notes": "Classic works best for immediate retention; slowmo shines on close-quarters combat; replay excels for high-skill shots."
+    "recommended": "replay",
+    "notes": "Classic works best for fast gags; replay style excels for clutch moments in shooters and sports goals; slowmo suits epic cinematic crashes."
   },
   "reel_types": {
     "recommended": [
+      "replay",
       "classic",
       "slowmo",
-      "pov",
       "montage"
     ],
     "new_ideas": [
-      "Side-by-side split screen comparing old-gen physics vs current-gen engine anomalies",
-      "Silent gameplay synced entirely to ambient ASMR sound design without background music"
+      "Split-screen comparison Reels showing player input vs. in-game chaotic results",
+      "Interactive mini-quiz overlays prompting the viewer to guess the exact play outcome"
     ]
   },
   "music": {
     "genres": [
-      "phonk",
-      "hype",
-      "cinematic electronic"
+      "Phonk",
+      "Hard Bass",
+      "Cinematic Electronic",
+      "Hyperpop"
     ],
     "search_terms": [
-      "drift phonk",
       "gaming phonk",
-      "epic bass boost",
-      "synthwave hype"
+      "aggressive bass",
+      "epic cinematic edit",
+      "fast beat drop"
     ],
     "mood_bias": "hype",
     "songs": [
       {
-        "title": "METAMORPHOSIS",
+        "title": "Metamorphosis",
         "artist": "INTERWORLD",
         "mood": "hype",
-        "why": "Dominates high-energy montages and clutch gameplay moments across gaming reels."
+        "why": "Dominates high-energy gaming montages and clutch play edits."
       },
       {
-        "title": "Murder In My Mind",
-        "artist": "Kordhell",
-        "mood": "intense",
-        "why": "Top choice for fast-paced shooter highlights and chaotic vehicular stunts."
+        "title": "Aruarian Dance",
+        "artist": "Nujabes",
+        "mood": "chill",
+        "why": "Popular background track for relaxed exploration and cruising clips."
       }
     ]
   },
   "games": {
     "gta6": {
       "angles": [
-        "traffic AI freakouts",
-        "police chase escapes",
-        "sunset cruising aesthetics"
+        "physics engine glitches",
+        "hyper-realistic crowd AI reactions",
+        "high-speed police chases"
       ],
       "timely": [
-        "Winter weather update hype",
-        "community mapping theories"
+        "Latest open-world sandbox testing and viral stunt footage"
       ],
       "hashtags": [
         "#gta6",
-        "#gtavi",
-        "#gtaedit",
+        "#gtaivgameplay",
+        "#gtamoment",
         "#gamingclips"
       ],
       "avoid": [
-        "clickbait leaks",
-        "unverified release dates"
+        "fake leaks or unverified pre-release footage"
       ]
     },
     "cod": {
       "angles": [
-        "insane sniper flicks",
+        "insane 360 snipes",
         "hot mic reactions",
-        "last-second search and destroy clutches"
+        "last-second warzone clutch wins"
       ],
       "timely": [
-        "Season reloaded updates",
-        "new weapon meta balancing"
+        "New seasonal weapon meta and tactical updates"
       ],
       "hashtags": [
-        "#codclips",
-        "#mw3",
+        "#cod",
         "#warzone",
-        "#callofduty"
+        "#callofduty",
+        "#codclips"
       ],
       "avoid": [
-        "cheating accusations",
-        "toxic lobby rants"
+        "repetitive lobby waiting screens"
       ]
     },
     "fc27": {
       "angles": [
-        "ridiculous outside-the-box trivellas",
-        "goalkeeper blunder comedy",
-        "fut champs rage quits"
+        "last-minute 90th-minute bicycle kick winners",
+        "hilarious goalkeeper AI bloopers",
+        "rage quit reactions"
       ],
       "timely": [
-        "Team of the week drops",
-        "winter wildcards promotion"
+        "Weekend League highlights and ultimate team pack reactions"
       ],
       "hashtags": [
         "#fc27",
         "#easportsfc",
-        "#fut",
-        "#fifagenerations"
+        "#fifa",
+        "#fut"
       ],
       "avoid": [
-        "scripting conspiracy rants",
-        "unlicensed player names"
+        "long menu navigation sequences"
       ]
     }
   },
   "caption_tips": [
-    "Keep text overlays under 5 words to prevent cluttering mobile screens.",
-    "Ask an engaging question in the caption to spike comment velocity.",
-    "Place primary keywords in the first sentence for better search indexing."
+    "Keep captions under two lines to prevent covering the video content.",
+    "Use one direct question at the end to drive comment section debates."
   ],
   "algorithm_updates": [
-    "Instagram continues to prioritize original content and penalizes unedited third-party watermarks; ensure gameplay is clean and natively cropped to 9:16."
+    "Instagram continues to prioritize original content and share rate over basic view counts, pushing creators to make clips people want to send to friends."
   ],
   "sources": [
-    "https://about.instagram.com/blog",
+    "https://about.instagram.com/blog/announcements",
     "https://creators.instagram.com/"
   ],
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "provider": "gemini"
 }
